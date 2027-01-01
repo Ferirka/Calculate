@@ -1,10 +1,8 @@
 // Калькулятор
 
 
+
 // Счет
-
-       
-
 
 function calculate(a, operator, b) {
         if (operator === '+') {
